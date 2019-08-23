@@ -36,10 +36,7 @@ class MyTracking(Model):
 
 In order to use this new tracking method the new file must be in your PYTHONPATH, and you need to specify the following in your yaml file:
 
-```
-
-#!yaml
-
+```yaml
 PATHS:
   # Files produces with EddyIdentification
   FILES_PATTERN: {files_in}
@@ -54,10 +51,7 @@ Run this in the command line as: $ EddyTracking my_tracking.yaml
 
 Common functions, which can be overwritten:
 
-```
-
-#!python
-
+```python
 class MyTracking(Model):
 
     @staticmethod
