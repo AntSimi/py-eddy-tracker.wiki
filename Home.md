@@ -4,8 +4,7 @@ You can create your own tracking procedure with inheritance of **py_eddy_tracker
 
 To do this you simply create a new class in a python file
 
-```
-#!python
+```python
 from py_eddy_tracker.observations import EddiesObservations as Model
 
 class MyTracking(Model):
